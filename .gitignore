@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Model files
+models/*.pkl
+
+# Data files
+datasets/Data
+datasets/porto_data
+data/*.csv
+data/*.json
+data/*.xlsx
+data/*.zip
+
+# Outputs
+outputs/*.png
+outputs/*.html
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
