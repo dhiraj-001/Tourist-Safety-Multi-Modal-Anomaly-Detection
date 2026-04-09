@@ -1,3 +1,4 @@
+from pathlib import Path
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from typing import List
@@ -5,10 +6,13 @@ import pandas as pd
 
 from tourist_model import load_model, engineer_features
 
-WALK_MODEL_PATH = "../models/isolation_forest.pkl"
-WALK_SCALER_PATH = "../models/scaler.pkl"
-DRIVE_MODEL_PATH = "../models/driving_model.pkl"
-DRIVE_SCALER_PATH = "../models/driving_scaler.pkl"
+BASE_DIR = Path(__file__).resolve().parent.parent
+MODELS_DIR = BASE_DIR / "models"
+
+WALK_MODEL_PATH = str(MODELS_DIR / "isolation_forest.pkl")
+WALK_SCALER_PATH = str(MODELS_DIR / "scaler.pkl")
+DRIVE_MODEL_PATH = str(MODELS_DIR / "driving_model.pkl")
+DRIVE_SCALER_PATH = str(MODELS_DIR / "driving_scaler.pkl")
 
 
 class GPSPoint(BaseModel):
